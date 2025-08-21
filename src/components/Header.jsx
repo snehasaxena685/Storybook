@@ -1,10 +1,16 @@
 import React from "react";
-import "./Header.css";
+import { Link } from "react-router-dom";
 
-export default function Header({ title }) {
+function Header() {
   return (
     <header className="header">
-      <h1>{title}</h1>
+      <h2 className="logo">MyApp</h2>
+      <nav>
+        <Link to="/">Login</Link>
+        <Link to="/register">Register</Link>
+      </nav>
     </header>
   );
 }
+
+export default Header;
